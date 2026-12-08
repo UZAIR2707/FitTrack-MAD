@@ -1,7 +1,9 @@
 import { Ionicons } from "@expo/vector-icons";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { useRouter } from "expo-router";
+import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 
 export default function Home() {
+  const router = useRouter();
   return (
     <ScrollView style={styles.container}>
       <View style={styles.header}>
@@ -16,16 +18,21 @@ export default function Home() {
       </View>
       <Text style={styles.sectionTitle}>YOUR FITNESS TOOLS</Text>
 
-      <View style={styles.quickCard}>
+      <Pressable
+        style={styles.quickCard}
+        onPress={() => router.push("/exercises")}
+      >
         <Ionicons name="barbell-outline" size={28} color="#B9F36B" />
+
         <View style={styles.quickText}>
           <Text style={styles.quickTitle}>Exercise Library</Text>
           <Text style={styles.quickSubtitle}>
             Explore exercises by muscle group
           </Text>
         </View>
+
         <Ionicons name="chevron-forward" size={20} color="#AAB6C8" />
-      </View>
+      </Pressable>
 
       <View style={styles.quickCard}>
         <Ionicons name="calendar-outline" size={28} color="#B9F36B" />

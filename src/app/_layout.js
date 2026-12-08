@@ -27,6 +27,10 @@ export default function RootLayout() {
             title: "FitTrack",
           }}
         />
+        <Stack.Screen
+          name="exercises"
+          options={{ title: "Exercise Library" }}
+        />
       </Stack>
     </View>
   );
