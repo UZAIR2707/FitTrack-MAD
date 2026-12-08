@@ -31,6 +31,7 @@ export default function RootLayout() {
           name="exercises"
           options={{ title: "Exercise Library" }}
         />
+        <Stack.Screen name="planner" options={{ title: "Workout Planner" }} />
       </Stack>
     </View>
   );

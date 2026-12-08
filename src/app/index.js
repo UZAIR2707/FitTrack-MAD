@@ -34,7 +34,22 @@ export default function Home() {
         <Ionicons name="chevron-forward" size={20} color="#AAB6C8" />
       </Pressable>
 
-      <View style={styles.quickCard}>
+      <Pressable
+        style={styles.quickCard}
+        onPress={() => router.push("/planner")}
+      >
+        <Ionicons name="calendar-outline" size={24} color="#B9F36B" />
+
+        <View style={styles.quickText}>
+          <Text style={styles.quickTitle}>Workout Planner</Text>
+          <Text style={styles.quickSubtitle}>
+            Organize your weekly workout split
+          </Text>
+        </View>
+
+        <Ionicons name="chevron-forward" size={20} color="#8A94A6" />
+      </Pressable>
+      {/* <View style={styles.quickCard}>
         <Ionicons name="calendar-outline" size={28} color="#B9F36B" />
         <View style={styles.quickText}>
           <Text style={styles.quickTitle}>Workout Planner</Text>
@@ -43,7 +58,7 @@ export default function Home() {
           </Text>
         </View>
         <Ionicons name="chevron-forward" size={20} color="#AAB6C8" />
-      </View>
+      </View> */}
 
       <View style={styles.quickCard}>
         <Ionicons name="stats-chart-outline" size={28} color="#B9F36B" />
